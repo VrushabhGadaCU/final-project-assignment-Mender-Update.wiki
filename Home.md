@@ -1,6 +1,6 @@
 # Project Overview
 
-<img width="561" height="621" alt="Copy of AESD drawio (1)" src="https://github.com/user-attachments/assets/d1359420-9a36-4c3c-b925-504be715f334" />
+<img width="561" height="621" alt="Copy of AESD drawio (2)" src="https://github.com/user-attachments/assets/a14f0d75-bf86-4862-82ef-1c7fdae96742" />
 
 ## Overview
 
