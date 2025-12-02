@@ -1,12 +1,11 @@
 # Project Overview
 
+<img width="561" height="621" alt="Copy of AESD drawio (1)" src="https://github.com/user-attachments/assets/d1359420-9a36-4c3c-b925-504be715f334" />
 
 ## Overview
 
 - Create an secure image were U-boot will check the signature of the image if it matches then boot
 - Update the kernal image with over the air that boots along with the U-boot
-
-<img width="553" height="716" alt="Screenshot from 2025-11-02 19-25-28" src="https://github.com/user-attachments/assets/7193e6ee-ab4c-47a4-a430-02b6365fb10c" />
 
 ### Goals
 1. Build a secure, reliable Yocto-based Linux image for Raspberry Pi that boots only verified, signed firmware and kernel using U-Boot verified boot (FIT+RSA).
