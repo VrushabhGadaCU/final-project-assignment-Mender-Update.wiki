@@ -1,6 +1,6 @@
-# **Bhavya Saravanan Final Project Demo**
+**Bhavya Saravanan Final Project Demo**
 
-**Overview**
+## **Overview**
 
 This project implements a secure Over-the-Air (OTA) update system for Raspberry Pi 4 devices using the Mender framework. A custom Linux distribution is built with the Yocto Project, featuring an A/B dual root-filesystem layout that enables safe and atomic system updates.
 
@@ -8,7 +8,7 @@ During an update, the new firmware image (which includes the kernel, root filesy
 
 To enhance security, the project integrates Mender’s artifact signature verification. Update artifacts are cryptographically signed using a private key, which is securely held by the development or CI system. The corresponding public key is embedded in the device image and used during updates to verify the authenticity and integrity of each artifact. This ensures that only trusted and untampered firmware can be installed on the device.
 
-**Contribution**
+## **Contribution**
 
 1. Mender Server Deployment & Configuration:
    Set up the Mender server (hosted or local), managed device registration, and configured the backend required for OTA deployments.
@@ -22,7 +22,7 @@ To enhance security, the project integrates Mender’s artifact signature verifi
 4. Update Verification & Testing:
    Verified OTA success through partition state checks, artifact name changes, and rollback testing. Confirmed that the system correctly performs updates end-to-end and reverts safely when required.
 
-**Challenges**
+## **Challenges**
 
 1. Mismatch Between Meta-Mender Community Layers and Yocto Kirkstone U-Boot Version:
 One of the major challenges was the version incompatibility between the meta-mender-raspberrypi community layer and the U-Boot version provided by Yocto Kirkstone. The community layer expected an older U-Boot revision, which caused build failures and incompatibility errors. After multiple attempts, the issue was resolved by switching to the official meta-mender-core Raspberry Pi support repository, which aligned with the Kirkstone branch and provided stable integration for the A/B update workflow.
@@ -30,7 +30,7 @@ One of the major challenges was the version incompatibility between the meta-men
 2. Mender Client Configuration & Integration Complexity:
 Enabling the Mender client inside the custom Yocto image required several layers of configuration—device identity files, server connection parameters, partition layout verification, and rootfs configuration entries. Getting all of these aligned so that the device correctly registers, polls the server, downloads artifacts, and responds to deployments was challenging. Multiple build–flash–test cycles were needed before the client functioned reliably without registration or update failures.
 
-**Lessons Learned**
+## **Lessons Learned**
 
 1. Gained a strong understanding of how the Mender OTA pipeline works end-to-end, including configuring the Mender client, preparing device-side settings, and ensuring the server–client communication flow operates correctly.
 
