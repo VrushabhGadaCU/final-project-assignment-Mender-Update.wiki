@@ -4,15 +4,13 @@
 
 ## Overview
 
-- Create an secure image were U-boot will check the signature of the image if it matches then boot
+
 - Update the kernal image with over the air that boots along with the U-boot
-
+- Only signature matching image should be update
 ### Goals
-1. Build a secure, reliable Yocto-based Linux image for Raspberry Pi that boots only verified, signed firmware and kernel using U-Boot verified boot (FIT+RSA).
+1. Implement an Over-The-Air (OTA) update mechanism that allows the device to safely receive, verify, and install firmware updates without manual intervention.
 
-2. Implement an Over-The-Air (OTA) update mechanism that allows the device to safely receive, verify, and install firmware updates without manual intervention.
-
-3. Demonstrate a full secure boot + OTA pipeline across multiple updates, showcasing real-world applicability for embedded systems in IoT, industrial, or consumer devices.
+2. Demonstrate a full secure boot + OTA pipeline across multiple updates, showcasing real-world applicability for embedded systems in IoT, industrial, or consumer devices.
 
 ### Motivation
 In today’s connected world, embedded devices such as Raspberry Pi-based systems are increasingly used in critical applications, from industrial automation to smart homes, making the security and reliability of firmware updates essential. Traditional update mechanisms are often prone to errors or malicious tampering, which can compromise system safety and data integrity. Our project addresses this challenge by integrating U-Boot verified boot with secure OTA updates, ensuring that only trusted software runs on the device. By automating update delivery while maintaining verification and rollback capabilities, the system becomes robust, secure, and user-friendly, providing hands-on experience with modern embedded security practices and preparing us for real-world deployment scenarios.
@@ -51,6 +49,7 @@ N/A
 - Vrushabh Ramesh Gada 
     -  Base Image
     -  U-Boot implementation
+    - Mender Key verification
 - Bhavya Saravanan
     - Server setup
     - OTA implementation
