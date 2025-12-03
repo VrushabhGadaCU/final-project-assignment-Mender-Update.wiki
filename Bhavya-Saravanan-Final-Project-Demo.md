@@ -1,4 +1,3 @@
-**Bhavya Saravanan Final Project Demo**
 
 ## **Overview**
 
