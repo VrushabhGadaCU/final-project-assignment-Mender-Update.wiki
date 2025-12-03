@@ -40,7 +40,6 @@ N/A
 
 ## Source Code Organization
 - Yocto Repository will be hosted at [yocto repo](https://github.com/VrushabhGadaCU/Yocto_Repo) 
-- OTA code repo [repo](https://github.com/VrushabhGadaCU/OTA_KERNAL)   
 
 ## Group Overview
 
