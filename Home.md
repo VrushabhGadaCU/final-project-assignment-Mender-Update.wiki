@@ -57,3 +57,7 @@ N/A
 ## Schedule Page
 
 [Schedule](https://github.com/users/VrushabhGadaCU/projects/2/views/1?groupedBy%5BcolumnId%5D=234617497) 
+
+## Student Demos
+
+Bhavya Saravanan [Video](https://drive.google.com/file/d/1CuWFCRGBTiwA1-CZm61z2_ZEHwCH5ygq/view?usp=sharing)
