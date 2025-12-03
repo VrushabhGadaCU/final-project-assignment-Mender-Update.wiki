@@ -11,7 +11,8 @@ To enhance security, the project integrates Mender’s artifact signature verifi
 [Video](https://drive.google.com/file/d/1CuWFCRGBTiwA1-CZm61z2_ZEHwCH5ygq/view?usp=sharing) [video length is a little long(need to show everything without clipping)as it will take time to reboot the new image, and a shorter version of this video is in my teammate's page demo video]
 - Block Diagram Explained
 - Code Explained
-- OTA process update verified
+- Mender Client and Server Handling
+- OTA Process Explanation
 
 ## **Contribution**
 
