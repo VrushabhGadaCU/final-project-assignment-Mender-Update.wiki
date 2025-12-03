@@ -8,7 +8,7 @@ During an update, the new firmware image (which includes the kernel, root filesy
 To enhance security, the project integrates Mender’s artifact signature verification. Update artifacts are cryptographically signed using a private key, which is securely held by the development or CI system. The corresponding public key is embedded in the device image and used during updates to verify the authenticity and integrity of each artifact. This ensures that only trusted and untampered firmware can be installed on the device.
 
 ## Video Outline
-[Video](https://drive.google.com/file/d/1CuWFCRGBTiwA1-CZm61z2_ZEHwCH5ygq/view?usp=sharing)[video length is a little long as it will take time to reboot the new image, and a shorter version of this video is in my teammate's demo]
+[Video](https://drive.google.com/file/d/1CuWFCRGBTiwA1-CZm61z2_ZEHwCH5ygq/view?usp=sharing) [video length is a little long(need to show everything without clipping)as it will take time to reboot the new image, and a shorter version of this video is in my teammate's page demo video]
 - Block Diagram Explained
 - Code Explained
 - OTA process update verified
