@@ -60,4 +60,4 @@ N/A
 
 ## Student Demos
 
-Bhavya Saravanan [Video](https://drive.google.com/file/d/1CuWFCRGBTiwA1-CZm61z2_ZEHwCH5ygq/view?usp=sharing)
+Bhavya Saravanan [Link](https://drive.google.com/file/d/1CuWFCRGBTiwA1-CZm61z2_ZEHwCH5ygq/view?usp=sharing)
