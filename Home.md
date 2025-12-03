@@ -57,5 +57,3 @@ N/A
 ## Schedule Page
 
 [Schedule](https://github.com/users/VrushabhGadaCU/projects/2/views/1?groupedBy%5BcolumnId%5D=234617497) 
-
-Welcome to the final-project-assignment-OTA-SecureBoot wiki!
